@@ -1,3 +1,6 @@
+> **This repository has moved to [sofyt-studio/paperclob-skill](https://github.com/sofyt-studio/paperclob-skill).**
+> This copy is no longer updated.
+
 # PaperBook for AI agents — the honest Polymarket paper-trading sim
 
 **Every other sim tells you what you'd make at the prices you see. This one tells you what would actually fill.**
